@@ -28,7 +28,6 @@
   <img src="https://skillicons.dev/icons?i=python,pytorch" />
 </p>
 
-## 📊 GitHub Analytics
 
 <p align="center">
   <a href="https://github.com/OnePunchMonk">
