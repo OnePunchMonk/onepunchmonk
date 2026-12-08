@@ -31,7 +31,16 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=onepunchmonk&theme=radical&hide_border=true" height="180"/>
+  <a href="https://github.com/OnePunchMonk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png">
+      <img src="assets/stats-light.png" alt="Avaya Aggarwal (@OnePunchMonk) GitHub stats: commits, merged pull requests, issues, reviews, top languages, and this week's contributions" width="860">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>Auto-refreshed daily by <a href=".github/workflows/stats.yml">GitHub Actions</a></sub>
 </p>
 
 ## 🔗 Connect with Me
